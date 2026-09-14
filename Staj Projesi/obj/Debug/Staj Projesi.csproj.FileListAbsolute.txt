@@ -1,0 +1,34 @@
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\bin\Debug\Staj Projesi.exe.config
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\bin\Debug\Staj Projesi.exe
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\bin\Debug\Staj Projesi.pdb
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.csproj.AssemblyReference.cache
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.Properties.Resources.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.csproj.GenerateResource.cache
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.csproj.CoreCompileInputs.cache
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.exe
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.pdb
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.KisiselBilgiModulu.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.KullaniciGirisSayfasi.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.Anasayfa.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.GorevTakipModulu.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.FrmGrafikler.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.HarcamaTakipModulu.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.FrmHarcamaGrafik.resources
+C:\Users\gdged\Desktop\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.Raporlama.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.csproj.AssemblyReference.cache
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.AnaSayfa.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.FrmGrafikler.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.FrmHarcamaGrafik.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.GorevTakipModulu.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.HarcamaTakipModulu.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.KisiselBilgiModulu.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.KullaniciGirisSayfasi.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.Raporlama.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.csproj.GenerateResource.cache
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.exe
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.pdb
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\bin\Debug\Staj Projesi.exe.config
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\bin\Debug\Staj Projesi.exe
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\bin\Debug\Staj Projesi.pdb
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj_Projesi.Properties.Resources.resources
+C:\Users\gdged\Desktop\ASP.NET CORE MVC\Staj\C#\Staj Projesi\Staj Projesi\Staj Projesi\obj\Debug\Staj Projesi.csproj.CoreCompileInputs.cache
